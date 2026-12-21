@@ -259,3 +259,24 @@ Contact us privately:
 4. Publish CVE advisory on the agreed date
 
 **Do not disclose publicly before we have a fix.**
+
+
+## Troubleshooting
+
+### "Port 8080 already in use"
+```bash
+# Find and kill
+lsof -ti:8080 | xargs kill -9
+# Or change port
+./mvnw spring-boot:run --server.port=9090
+```
+
+### "Database connection refused"
+- Ensure Postgres/MySQL is running
+- Check `DATABASE_URL` in `.env`
+- Try: `docker-compose up db`
+
+### OutOfMemoryError
+```bash
+java -Xmx2g -jar target/Tourmind-Booking-Skills.jar  # Increase heap
+```
