@@ -280,3 +280,10 @@ lsof -ti:8080 | xargs kill -9
 ```bash
 java -Xmx2g -jar target/Tourmind-Booking-Skills.jar  # Increase heap
 ```
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
